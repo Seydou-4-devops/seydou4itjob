@@ -1,0 +1,12 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "blog",
+            "group": "blog.blog",
+            "database": "blog"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
